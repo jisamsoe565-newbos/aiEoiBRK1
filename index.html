@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+  name="viewport"
+  content="width=device-width, initial-scale=1.0, maximum-scale=1.0"
+>
+
+<meta
+  name="description"
+  content="Bad Girls Only — confidence, self-expression, lifestyle and inspiring content for women."
+>
+
+<meta
+  name="theme-color"
+  content="#09090d"
+>
+
+<title>Bad Girls Only | Featured Video</title>
+
+
+<style>
+
+/* =====================================================
+   RESET
+===================================================== */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  background:#08080c;
+  scroll-behavior:smooth;
+}
+
+body{
+
+  min-height:100vh;
+
+  background:
+    radial-gradient(
+      circle at 50% -10%,
+      rgba(255,40,130,.16),
+      transparent 34%
+    ),
+    radial-gradient(
+      circle at 100% 40%,
+      rgba(130,50,255,.08),
+      transparent 30%
+    ),
+    #08080c;
+
+  color:#fff;
+
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Helvetica,
+    Arial,
+    sans-serif;
+
+  padding:
+    28px
+    18px
+    50px;
+
+  overflow-x:hidden;
+
+  -webkit-font-smoothing:antialiased;
+}
+
+
+/* =====================================================
+   MAIN WRAPPER
+===================================================== */
+
+.container{
+
+  width:100%;
+
+  max-width:720px;
+
+  margin:0 auto;
+}
+
+
+/* =====================================================
+   MAIN CARD
+===================================================== */
+
+.post{
+
+  background:
+    linear-gradient(
+      180deg,
+      #141419 0%,
+      #101014 100%
+    );
+
+  border:
+    1px solid
+    rgba(255,255,255,.09);
+
+  border-radius:26px;
+
+  overflow:hidden;
+
+  box-shadow:
+    0 25px 80px rgba(0,0,0,.48),
+    0 0 0 1px rgba(255,255,255,.02);
+}
+
+
+/* =====================================================
+   COVER
+===================================================== */
+
+.cover{
+
+  position:relative;
+
+  width:100%;
+
+  background:#000;
+
+  overflow:hidden;
+}
+
+.cover img{
+
+  width:100%;
+
+  height:auto;
+
+  display:block;
+
+  object-fit:cover;
+}
+
+
+/* cover gradient */
+
+.cover:after{
+
+  content:"";
+
+  position:absolute;
+
+  left:0;
+  right:0;
+  bottom:0;
+
+  height:45%;
+
+  background:
+    linear-gradient(
+      to bottom,
+      transparent,
+      rgba(0,0,0,.65)
+    );
+
+  pointer-events:none;
+}
+
+
+/* cover badge */
+
+.cover-badge{
+
+  position:absolute;
+
+  left:20px;
+  bottom:18px;
+
+  z-index:2;
+
+  display:flex;
+
+  align-items:center;
+
+  gap:7px;
+
+  padding:
+    8px
+    13px;
+
+  border-radius:999px;
+
+  background:
+    rgba(0,0,0,.62);
+
+  border:
+    1px solid
+    rgba(255,255,255,.18);
+
+  backdrop-filter:blur(12px);
+
+  -webkit-backdrop-filter:blur(12px);
+
+  color:#fff;
+
+  font-size:11px;
+
+  font-weight:700;
+
+  letter-spacing:.8px;
+
+  text-transform:uppercase;
+}
+
+.cover-badge:before{
+
+  content:"";
+
+  width:6px;
+
+  height:6px;
+
+  border-radius:50%;
+
+  background:#ff2b82;
+
+  box-shadow:
+    0 0 10px
+    rgba(255,43,130,.9);
+}
+
+
+/* =====================================================
+   CONTENT
+===================================================== */
+
+.content{
+
+  padding:
+    28px
+    28px
+    24px;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.heading{
+
+  display:flex;
+
+  align-items:flex-start;
+
+  justify-content:space-between;
+
+  gap:15px;
+}
+
+.title{
+
+  font-size:28px;
+
+  line-height:1.15;
+
+  font-weight:800;
+
+  letter-spacing:-.6px;
+
+  color:#fff;
+}
+
+.eyebrow{
+
+  display:inline-block;
+
+  margin-bottom:7px;
+
+  font-size:10px;
+
+  font-weight:700;
+
+  letter-spacing:1.3px;
+
+  text-transform:uppercase;
+
+  color:#ff4b96;
+}
+
+.subtitle{
+
+  max-width:570px;
+
+  margin-top:9px;
+
+  font-size:14px;
+
+  line-height:1.65;
+
+  color:#a7a7b0;
+}
+
+
+/* =====================================================
+   VIDEO LINKS
+===================================================== */
+
+.links{
+
+  margin-top:23px;
+
+  display:grid;
+
+  gap:11px;
+}
+
+
+.link{
+
+  min-height:64px;
+
+  display:flex;
+
+  align-items:center;
+
+  gap:13px;
+
+  padding:
+    13px
+    15px;
+
+  color:#fff;
+
+  text-decoration:none;
+
+  background:
+    rgba(255,255,255,.045);
+
+  border:
+    1px solid
+    rgba(255,255,255,.085);
+
+  border-radius:15px;
+
+  transition:
+    transform .18s ease,
+    background .18s ease,
+    border-color .18s ease,
+    box-shadow .18s ease;
+
+  -webkit-tap-highlight-color:transparent;
+}
+
+.link:hover{
+
+  transform:translateY(-2px);
+
+  background:
+    rgba(255,255,255,.075);
+
+  border-color:
+    rgba(255,43,130,.38);
+
+  box-shadow:
+    0 10px 30px
+    rgba(0,0,0,.2);
+}
+
+.link:active{
+
+  transform:scale(.985);
+}
+
+
+/* primary */
+
+.link.primary{
+
+  background:
+    linear-gradient(
+      135deg,
+      #ff3287 0%,
+      #e60068 100%
+    );
+
+  border-color:transparent;
+
+  box-shadow:
+    0 12px 30px
+    rgba(230,0,104,.24);
+}
+
+.link.primary:hover{
+
+  background:
+    linear-gradient(
+      135deg,
+      #ff438f 0%,
+      #ee0870 100%
+    );
+
+  box-shadow:
+    0 15px 35px
+    rgba(230,0,104,.30);
+}
+
+
+/* =====================================================
+   ICON
+===================================================== */
+
+.icon{
+
+  width:38px;
+
+  height:38px;
+
+  flex:0 0 38px;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  border-radius:11px;
+
+  background:
+    rgba(255,255,255,.11);
+
+  font-size:16px;
+}
+
+.primary .icon{
+
+  background:
+    rgba(255,255,255,.18);
+}
+
+
+/* =====================================================
+   LINK TEXT
+===================================================== */
+
+.link-text{
+
+  min-width:0;
+
+  flex:1;
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:3px;
+}
+
+.link-title{
+
+  font-size:15px;
+
+  line-height:1.2;
+
+  font-weight:750;
+}
+
+.link-sub{
+
+  font-size:11px;
+
+  line-height:1.3;
+
+  color:
+    rgba(255,255,255,.62);
+}
+
+.primary .link-sub{
+
+  color:
+    rgba(255,255,255,.82);
+}
+
+
+/* arrow */
+
+.arrow{
+
+  flex:0 0 auto;
+
+  font-size:21px;
+
+  color:
+    rgba(255,255,255,.55);
+}
+
+
+/* =====================================================
+   QUALITY BAR
+===================================================== */
+
+.info{
+
+  display:flex;
+
+  align-items:center;
+
+  flex-wrap:wrap;
+
+  gap:8px;
+
+  margin-top:18px;
+
+  padding-top:17px;
+
+  border-top:
+    1px solid
+    rgba(255,255,255,.07);
+
+  color:#85858f;
+
+  font-size:12px;
+}
+
+.dot{
+
+  width:6px;
+
+  height:6px;
+
+  border-radius:50%;
+
+  background:#ff2b82;
+
+  box-shadow:
+    0 0 10px
+    rgba(255,43,130,.75);
+}
+
+
+/* =====================================================
+   ABOUT SECTION
+===================================================== */
+
+.about{
+
+  margin:
+    0
+    28px
+    25px;
+
+  padding:
+    22px;
+
+  background:
+    rgba(255,255,255,.035);
+
+  border:
+    1px solid
+    rgba(255,255,255,.065);
+
+  border-radius:17px;
+}
+
+.about-label{
+
+  margin-bottom:8px;
+
+  font-size:10px;
+
+  font-weight:750;
+
+  letter-spacing:1.2px;
+
+  text-transform:uppercase;
+
+  color:#ff4b96;
+}
+
+.about-title{
+
+  margin-bottom:9px;
+
+  font-size:18px;
+
+  line-height:1.3;
+
+  font-weight:750;
+
+  color:#fff;
+}
+
+.about-text{
+
+  font-size:13px;
+
+  line-height:1.7;
+
+  color:#9999a3;
+}
+
+
+/* =====================================================
+   FEATURE GRID
+===================================================== */
+
+.features{
+
+  margin-top:17px;
+
+  display:grid;
+
+  grid-template-columns:
+    repeat(3,1fr);
+
+  gap:9px;
+}
+
+.feature{
+
+  padding:
+    14px
+    10px;
+
+  text-align:center;
+
+  background:
+    rgba(255,255,255,.025);
+
+  border:
+    1px solid
+    rgba(255,255,255,.055);
+
+  border-radius:13px;
+}
+
+.feature-icon{
+
+  font-size:18px;
+
+  margin-bottom:7px;
+}
+
+.feature-title{
+
+  font-size:11px;
+
+  font-weight:700;
+
+  color:#ddd;
+}
+
+.feature-text{
+
+  margin-top:3px;
+
+  font-size:9px;
+
+  line-height:1.35;
+
+  color:#777781;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.footer{
+
+  padding:
+    0
+    28px
+    27px;
+
+  text-align:center;
+
+  color:#62626c;
+
+  font-size:10px;
+
+  line-height:1.5;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:600px){
+
+  body{
+
+    padding:
+      10px
+      7px
+      30px;
+  }
+
+  .container{
+
+    max-width:480px;
+  }
+
+  .post{
+
+    border-radius:20px;
+  }
+
+  .content{
+
+    padding:
+      21px
+      15px
+      19px;
+  }
+
+  .title{
+
+    font-size:22px;
+  }
+
+  .subtitle{
+
+    font-size:13px;
+
+    line-height:1.6;
+  }
+
+  .links{
+
+    margin-top:19px;
+
+    gap:9px;
+  }
+
+  .link{
+
+    min-height:59px;
+
+    padding:
+      11px
+      12px;
+  }
+
+  .icon{
+
+    width:35px;
+
+    height:35px;
+
+    flex-basis:35px;
+  }
+
+  .link-title{
+
+    font-size:14px;
+  }
+
+  .link-sub{
+
+    font-size:10px;
+  }
+
+  .about{
+
+    margin:
+      0
+      15px
+      19px;
+
+    padding:
+      18px
+      16px;
+  }
+
+  .about-title{
+
+    font-size:17px;
+  }
+
+  .about-text{
+
+    font-size:12px;
+
+    line-height:1.65;
+  }
+
+  .features{
+
+    gap:7px;
+  }
+
+  .feature{
+
+    padding:
+      12px
+      6px;
+  }
+
+  .footer{
+
+    padding:
+      0
+      15px
+      21px;
+  }
+
+}
+
+
+/* =====================================================
+   VERY SMALL PHONES
+===================================================== */
+
+@media(max-width:360px){
+
+  .title{
+
+    font-size:20px;
+  }
+
+  .feature-title{
+
+    font-size:10px;
+  }
+
+  .feature-text{
+
+    font-size:8px;
+  }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<main class="post">
+
+
+<!-- =================================================
+     COVER
+================================================= -->
+
+<div class="cover">
+
+<img
+  src="https://i.imgur.com/YiQe8JP.jpeg"
+  alt="Bad Girls Only"
+  loading="eager"
+>
+
+<div class="cover-badge">
+  Bad Girls Only
+</div>
+
+</div>
+
+
+<!-- =================================================
+     MAIN CONTENT
+================================================= -->
+
+<div class="content">
+
+
+<div class="heading">
+
+<div>
+
+<div class="eyebrow">
+Featured Content
+</div>
+
+<div class="title">
+🎥 Video
+</div>
+
+<div class="subtitle">
+Choose your preferred server below for the best viewing experience.
+</div>
+
+</div>
+
+</div>
+
+
+<!-- =================================================
+     VIDEO BUTTONS
+================================================= -->
+
+<div class="links">
+
+
+<!-- FULL VERSION -->
+
+<a
+  class="link primary"
+  href="https://zealoushavoc.com/y2fg41p3x?key=7e782f516396d4adf438d74369174b3b"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+
+<span class="icon">
+▶
+</span>
+
+<span class="link-text">
+
+<span class="link-title">
+Full Version
+</span>
+
+<span class="link-sub">
+Watch the featured video
+</span>
+
+</span>
+
+<span class="arrow">
+›
+</span>
+
+</a>
+
+
+<!-- SERVER 1 -->
+
+<a
+  class="link"
+  href="https://jisamsoe565-newbos.github.io/ngopiyuk/?v=SDtfCePG1.mp4"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+
+<span class="icon">
+▶
+</span>
+
+<span class="link-text">
+
+<span class="link-title">
+Alternate Server 1
+</span>
+
+<span class="link-sub">
+Alternative video player
+</span>
+
+</span>
+
+<span class="arrow">
+›
+</span>
+
+</a>
+
+
+<!-- SERVER 2 -->
+
+<a
+  class="link"
+  href="https://zealoushavoc.com/y2fg41p3x?key=7e782f516396d4adf438d74369174b3b"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+
+<span class="icon">
+▶
+</span>
+
+<span class="link-text">
+
+<span class="link-title">
+Alternate Server 2
+</span>
+
+<span class="link-sub">
+Backup viewing option
+</span>
+
+</span>
+
+<span class="arrow">
+›
+</span>
+
+</a>
+
+
+</div>
+
+
+<!-- =================================================
+     QUALITY INFO
+================================================= -->
+
+<div class="info">
+
+<span class="dot"></span>
+
+<span>HD Quality</span>
+
+<span>•</span>
+
+<span>Fast Loading</span>
+
+<span>•</span>
+
+<span>Mobile Friendly</span>
+
+</div>
+
+
+</div>
+
+
+<!-- =================================================
+     ABOUT
+================================================= -->
+
+<section class="about">
+
+<div class="about-label">
+About This Page
+</div>
+
+<div class="about-title">
+Welcome to Bad Girls Only
+</div>
+
+<div class="about-text">
+
+A space for confidence, self-expression, lifestyle,
+and inspiring content. Explore the featured post above
+and choose the viewing option that works best for you.
+
+</div>
+
+
+<!-- FEATURE BOXES -->
+
+<div class="features">
+
+
+<div class="feature">
+
+<div class="feature-icon">
+✨
+</div>
+
+<div class="feature-title">
+Confidence
+</div>
+
+<div class="feature-text">
+Own your style
+</div>
+
+</div>
+
+
+<div class="feature">
+
+<div class="feature-icon">
+💗
+</div>
+
+<div class="feature-title">
+Self-Love
+</div>
+
+<div class="feature-text">
+Be unapologetically you
+</div>
+
+</div>
+
+
+<div class="feature">
+
+<div class="feature-icon">
+⚡
+</div>
+
+<div class="feature-title">
+Energy
+</div>
+
+<div class="feature-text">
+Good vibes only
+</div>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- =================================================
+     FOOTER
+================================================= -->
+
+<div class="footer">
+
+Bad Girls Only • Confidence • Lifestyle • Self-Expression
+
+</div>
+
+
+</main>
+
+
+</div>
+
+
+<!-- =================================================
+     HISTATS
+================================================= -->
+
+<!-- Histats.com  START  (aync)-->
+
+<script type="text/javascript">
+
+var _Hasync = _Hasync || [];
+
+_Hasync.push([
+  'Histats.start',
+  '1,5040198,4,9,110,60,00011111'
+]);
+
+_Hasync.push([
+  'Histats.fasi',
+  '1'
+]);
+
+_Hasync.push([
+  'Histats.track_hits',
+  ''
+]);
+
+(function(){
+
+  var hs =
+    document.createElement('script');
+
+  hs.type =
+    'text/javascript';
+
+  hs.async =
+    true;
+
+  hs.src =
+    '//s10.histats.com/js15_as.js';
+
+  (
+    document.getElementsByTagName('head')[0] ||
+    document.getElementsByTagName('body')[0]
+  ).appendChild(hs);
+
+})();
+
+</script>
+
+
+<noscript>
+
+<a
+  href="/"
+  target="_blank"
+>
+
+<img
+  src="//sstatic1.histats.com/0.gif?5040198&101"
+  alt=""
+  border="0"
+>
+
+</a>
+
+</noscript>
+
+<!-- Histats.com  END -->
+
+
+</body>
+
+</html>
